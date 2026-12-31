@@ -8,3 +8,15 @@
   background-position: center center !important;
   background-repeat: no-repeat !important;
 }
+/* MOTHER IMAGE FINAL FIX */
+.film-art.art-mother {
+  background: url("/mother.webp") center center / cover no-repeat !important;
+}
+
+.film-art.art-mother::before {
+  background: transparent !important;
+}
+
+.film-art.art-mother .art-symbol {
+  display: none !important;
+}
