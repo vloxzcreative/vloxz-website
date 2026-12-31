@@ -10,7 +10,7 @@
 }
 /* MOTHER IMAGE FINAL FIX */
 .film-art.art-mother {
-  background: url("/mother.webp") center center / cover no-repeat !important;
+  background: url("./mother.webp") center center / contain no-repeat !important;
 }
 
 .film-art.art-mother::before {
