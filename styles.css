@@ -20,3 +20,83 @@
 .film-art.art-mother .art-symbol {
   display: none !important;
 }
+
+
+/* FILM 02 & 03 — IMAGE FIX */
+
+.film-art.art-door {
+  background-image: url("./A%20QUIET%20AGREEMENT%20WITH%20FOREVER.png") !important;
+  background-size: cover !important;
+  background-position: center !important;
+  background-repeat: no-repeat !important;
+}
+
+.film-art.art-city {
+  background-image: url("./THE%20LAST%20BREATH%20OF%20HOPE.png") !important;
+  background-size: cover !important;
+  background-position: center !important;
+  background-repeat: no-repeat !important;
+}
+
+.film-art.art-door::before,
+.film-art.art-city::before {
+  background: transparent !important;
+}
+
+.film-art.art-door .art-symbol,
+.film-art.art-city .art-symbol {
+  display: none !important;
+}
+
+
+/* FILM 02 & 03 — IMAGE FIX */
+
+.film-art.art-door {
+  background-image: url("./A%20QUIET%20AGREEMENT%20WITH%20FOREVER.png") !important;
+  background-size: cover !important;
+  background-position: center !important;
+  background-repeat: no-repeat !important;
+}
+
+.film-art.art-city {
+  background-image: url("./THE%20LAST%20BREATH%20OF%20HOPE.png") !important;
+  background-size: cover !important;
+  background-position: center !important;
+  background-repeat: no-repeat !important;
+}
+
+.film-art.art-door::before,
+.film-art.art-city::before {
+  background: transparent !important;
+}
+
+.film-art.art-door .art-symbol,
+.film-art.art-city .art-symbol {
+  display: none !important;
+}
+
+/* FILM 02 & 03 — IMAGE FIX */
+
+.film-art.art-door {
+  background-image: url("./A%20QUIET%20AGREEMENT%20WITH%20FOREVER.png") !important;
+  background-size: cover !important;
+  background-position: center !important;
+  background-repeat: no-repeat !important;
+}
+
+.film-art.art-city {
+  background-image: url("./THE%20LAST%20BREATH%20OF%20HOPE.png") !important;
+  background-size: cover !important;
+  background-position: center !important;
+  background-repeat: no-repeat !important;
+}
+
+.film-art.art-door::before,
+.film-art.art-city::before {
+  background: transparent !important;
+}
+
+.film-art.art-door .art-symbol,
+.film-art.art-city .art-symbol {
+  display: none !important;
+}
