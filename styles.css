@@ -100,3 +100,36 @@
 .film-art.art-city .art-symbol {
   display: none !important;
 }
+
+
+/* FOOTER SOCIAL LINKS */
+.footer-socials {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 28px;
+  margin: 28px 0;
+}
+
+.footer-socials a {
+  color: var(--muted);
+  font-size: 10px;
+  letter-spacing: 2px;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.footer-socials a:hover {
+  color: var(--gold);
+}
+
+@media (max-width: 640px) {
+  .footer-socials {
+    gap: 16px;
+  }
+
+  .footer-socials a {
+    font-size: 9px;
+  }
+}
