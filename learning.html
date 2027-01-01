@@ -1,0 +1,429 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>VLOXZ — Learning Center</title>
+<meta name="description" content="Learn the creative process behind filmmaking, storytelling, visual creation and AI-assisted workflows with VLOXZ.">
+<link rel="canonical" href="https://vloxz.com/learning.html">
+
+<style>
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #090909;
+    color: #f2f0eb;
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.7;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 8%;
+    border-bottom: 1px solid #252525;
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: 700;
+    letter-spacing: 4px;
+}
+
+.nav-link {
+    color: #aaa;
+    font-size: 12px;
+    letter-spacing: 2px;
+}
+
+.hero {
+    padding: 110px 8% 100px;
+    max-width: 1100px;
+}
+
+.eyebrow {
+    color: #b99a68;
+    font-size: 11px;
+    letter-spacing: 4px;
+    margin-bottom: 25px;
+}
+
+h1 {
+    font-size: clamp(42px, 7vw, 82px);
+    line-height: 1.08;
+    letter-spacing: -3px;
+    max-width: 850px;
+    margin-bottom: 30px;
+}
+
+.hero p {
+    color: #aaa;
+    max-width: 620px;
+    font-size: 17px;
+}
+
+.section {
+    padding: 75px 8%;
+    border-top: 1px solid #252525;
+}
+
+.section-heading {
+    font-size: 34px;
+    margin-bottom: 15px;
+}
+
+.section-intro {
+    color: #999;
+    max-width: 650px;
+    margin-bottom: 40px;
+}
+
+.modules {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px;
+}
+
+.module {
+    padding: 30px;
+    border: 1px solid #292929;
+    background: #101010;
+    transition: border-color .3s, transform .3s;
+}
+
+.module:hover {
+    border-color: #a98b5e;
+    transform: translateY(-3px);
+}
+
+.number {
+    color: #b99a68;
+    font-size: 12px;
+    letter-spacing: 2px;
+}
+
+.module h3 {
+    font-size: 22px;
+    margin: 15px 0 10px;
+}
+
+.module p {
+    color: #999;
+    font-size: 14px;
+}
+
+.workflow {
+    background: #111;
+}
+
+.steps {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 15px;
+    margin-top: 35px;
+}
+
+.step {
+    border-top: 1px solid #b99a68;
+    padding-top: 18px;
+}
+
+.step span {
+    color: #b99a68;
+    font-size: 11px;
+    letter-spacing: 2px;
+}
+
+.step h3 {
+    font-size: 17px;
+    margin-top: 12px;
+}
+
+.step p {
+    color: #999;
+    font-size: 13px;
+    margin-top: 8px;
+}
+
+.ai-box {
+    border: 1px solid #34302a;
+    padding: 38px;
+    background: #111;
+}
+
+.ai-box h2 {
+    font-size: 32px;
+    margin-bottom: 18px;
+}
+
+.ai-box p {
+    color: #aaa;
+    max-width: 700px;
+}
+
+.highlight {
+    color: #c7a875;
+}
+
+.closing {
+    text-align: center;
+    padding: 100px 8%;
+    border-top: 1px solid #252525;
+}
+
+.closing h2 {
+    font-size: clamp(30px, 5vw, 52px);
+    margin-bottom: 20px;
+}
+
+.closing p {
+    color: #999;
+    margin-bottom: 30px;
+}
+
+.cta {
+    display: inline-block;
+    border: 1px solid #b99a68;
+    padding: 13px 28px;
+    color: #d4b887;
+    font-size: 11px;
+    letter-spacing: 2px;
+}
+
+footer {
+    padding: 25px 8%;
+    border-top: 1px solid #252525;
+    color: #666;
+    font-size: 12px;
+    text-align: center;
+}
+
+@media (max-width: 700px) {
+    nav {
+        padding: 20px 6%;
+    }
+
+    .hero {
+        padding: 80px 6%;
+    }
+
+    .section {
+        padding: 60px 6%;
+    }
+
+    .modules {
+        grid-template-columns: 1fr;
+    }
+
+    .steps {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .ai-box {
+        padding: 25px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+    <a href="./index.html" class="logo">VLOXZ</a>
+    <a href="./index.html" class="nav-link">BACK TO HOME</a>
+</nav>
+
+<header class="hero">
+    <div class="eyebrow">VLOXZ CREATIVE LEARNING</div>
+    <h1>LEARN TO CREATE.<br>CREATE TO INSPIRE.</h1>
+    <p>
+        Every remarkable creation begins with an idea.
+        Discover the creative process behind storytelling,
+        cinematic filmmaking and visual creation.
+        Learn how to turn imagination into something real.
+    </p>
+</header>
+
+<section class="section">
+    <div class="eyebrow">THE LEARNING CENTER</div>
+    <h2 class="section-heading">Explore the Creative Process</h2>
+    <p class="section-intro">
+        Creativity is not just about having an idea.
+        It is about developing that idea, giving it direction,
+        and bringing it to life through a creative process.
+    </p>
+
+    <div class="modules">
+
+        <a href="#idea" class="module">
+            <span class="number">01 — DISCOVER</span>
+            <h3>Idea Development</h3>
+            <p>Learn how to find inspiration, recognize meaningful ideas and develop them into creative possibilities.</p>
+        </a>
+
+        <a href="#concept" class="module">
+            <span class="number">02 — DEVELOP</span>
+            <h3>Concept & Storytelling</h3>
+            <p>Turn an idea into a clear concept, build a narrative and communicate meaning through visual storytelling.</p>
+        </a>
+
+        <a href="#storyboard" class="module">
+            <span class="number">03 — VISUALIZE</span>
+            <h3>Storyboarding</h3>
+            <p>Transform your story into visual sequences. Understand composition, camera angles and continuity.</p>
+        </a>
+
+        <a href="#production" class="module">
+            <span class="number">04 — CREATE</span>
+            <h3>Film Production</h3>
+            <p>Explore how images, motion, lighting and visual direction come together to create a cinematic experience.</p>
+        </a>
+
+        <a href="#editing" class="module">
+            <span class="number">05 — REFINE</span>
+            <h3>Editing & Finalization</h3>
+            <p>Learn the principles of pacing, sequence, emotion, sound and visual continuity to shape the final film.</p>
+        </a>
+
+        <a href="#ai" class="module">
+            <span class="number">06 — COLLABORATE</span>
+            <h3>AI as a Creative Partner</h3>
+            <p>Discover how artificial intelligence can support your imagination throughout the creative journey.</p>
+        </a>
+
+    </div>
+</section>
+
+<section class="section workflow">
+    <div class="eyebrow">FROM IDEA TO CREATION</div>
+    <h2 class="section-heading">The Creative Journey</h2>
+    <p class="section-intro">
+        A creative workflow that connects imagination,
+        storytelling and production into one continuous process.
+    </p>
+
+    <div class="steps">
+        <div class="step">
+            <span>01</span>
+            <h3>IDEA</h3>
+            <p>Find something worth exploring.</p>
+        </div>
+
+        <div class="step">
+            <span>02</span>
+            <h3>CONCEPT</h3>
+            <p>Give the idea meaning and direction.</p>
+        </div>
+
+        <div class="step">
+            <span>03</span>
+            <h3>STORYBOARD</h3>
+            <p>Imagine the story visually.</p>
+        </div>
+
+        <div class="step">
+            <span>04</span>
+            <h3>PRODUCTION</h3>
+            <p>Bring the vision to life.</p>
+        </div>
+
+        <div class="step">
+            <span>05</span>
+            <h3>EDITING</h3>
+            <p>Shape everything into a final work.</p>
+        </div>
+    </div>
+</section>
+
+<section class="section" id="ai">
+    <div class="eyebrow">CREATE WITH INTELLIGENCE</div>
+    <div class="ai-box">
+        <h2>AI Doesn't Replace Your Creativity.</h2>
+        <p>
+            Artificial intelligence can help you explore ideas,
+            develop concepts, write stories, create visual references
+            and support the production process.
+            But the vision, creative decisions and meaning come from you.
+            <br><br>
+            <span class="highlight">
+            YOU ARE THE CREATOR. AI IS YOUR CREATIVE PARTNER.
+            </span>
+        </p>
+    </div>
+</section>
+
+<section class="section" id="idea">
+    <div class="eyebrow">01 — DISCOVER</div>
+    <h2 class="section-heading">Every Creation Begins Somewhere.</h2>
+    <p class="section-intro">
+        A conversation, a book, an observation or a small moment
+        in everyday life can become the beginning of something
+        extraordinary. Learn to recognize possibilities around you.
+    </p>
+</section>
+
+<section class="section" id="concept">
+    <div class="eyebrow">02 — DEVELOP</div>
+    <h2 class="section-heading">Give Your Idea a Direction.</h2>
+    <p class="section-intro">
+        Explore how to shape an idea into a concept with a clear
+        message, a meaningful story and a strong visual approach.
+    </p>
+</section>
+
+<section class="section" id="storyboard">
+    <div class="eyebrow">03 — VISUALIZE</div>
+    <h2 class="section-heading">See the Story Before It Happens.</h2>
+    <p class="section-intro">
+        Learn how visual sequences, composition and camera
+        perspectives help you plan the story before production begins.
+    </p>
+</section>
+
+<section class="section" id="production">
+    <div class="eyebrow">04 — CREATE</div>
+    <h2 class="section-heading">Bring Your Vision to Life.</h2>
+    <p class="section-intro">
+        Understand the creative decisions behind cinematic visuals,
+        motion, atmosphere, lighting and visual consistency.
+    </p>
+</section>
+
+<section class="section" id="editing">
+    <div class="eyebrow">05 — REFINE</div>
+    <h2 class="section-heading">Shape the Final Experience.</h2>
+    <p class="section-intro">
+        Discover how sequence, rhythm, emotion, music and sound
+        transform individual scenes into a complete story.
+    </p>
+</section>
+
+<section class="closing">
+    <div class="eyebrow">YOUR CREATIVE JOURNEY STARTS HERE</div>
+    <h2>Think Like a Creator.<br>Create Like a Storyteller.</h2>
+    <p>Rooted in your creative vision. Open to the world's interpretation.</p>
+    <a href="./index.html" class="cta">EXPLORE VLOXZ</a>
+</section>
+
+<footer>
+    © 2027 VLOXZ — CREATIVE LEARNING
+</footer>
+
+</body>
+</html>
